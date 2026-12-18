@@ -1,0 +1,1836 @@
+[
+  {
+    "id": "B000",
+    "question": "In scikit-learn 1.5.2, what is the default bootstrap of RandomForestClassifier?",
+    "answers": [
+      "True"
+    ],
+    "refs": [
+      "RandomForestClassifier/1.5.2/bootstrap"
+    ],
+    "category": "factual",
+    "split": "dev",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B001",
+    "question": "RandomForestClassifier (0.20.4): give the criterion constructor default.",
+    "answers": [
+      "gini"
+    ],
+    "refs": [
+      "RandomForestClassifier/0.20.4/criterion"
+    ],
+    "category": "terminology",
+    "split": "dev",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B002",
+    "question": "What is the initial split quality measure for RandomForestClassifier in 1.5.2?",
+    "answers": [
+      "gini"
+    ],
+    "refs": [
+      "RandomForestClassifier/1.5.2/criterion"
+    ],
+    "category": "paraphrase",
+    "split": "dev",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B003",
+    "question": "For RandomForestClassifier in 0.20.4, list the defaults of bootstrap and criterion, in that order.",
+    "answers": [
+      "True, gini"
+    ],
+    "refs": [
+      "RandomForestClassifier/0.20.4/bootstrap",
+      "RandomForestClassifier/0.20.4/criterion"
+    ],
+    "category": "multi",
+    "split": "dev",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B004",
+    "question": "What is the default gpu_memory_limit of RandomForestClassifier in 1.5.2?",
+    "answers": [],
+    "refs": [],
+    "category": "missing",
+    "split": "dev",
+    "dataset": "B",
+    "version": "",
+    "verification": "provisional absence"
+  },
+  {
+    "id": "B005",
+    "question": "What training time in seconds is guaranteed for RandomForestClassifier on a laptop?",
+    "answers": [],
+    "refs": [],
+    "category": "missing",
+    "split": "dev",
+    "dataset": "B",
+    "version": "",
+    "verification": "provisional absence"
+  },
+  {
+    "id": "B006",
+    "question": "What is the default max_features for RandomForestClassifier in scikit-learn 0.20.4?",
+    "answers": [
+      "auto"
+    ],
+    "refs": [
+      "RandomForestClassifier/0.20.4/max_features"
+    ],
+    "category": "version",
+    "split": "dev",
+    "dataset": "B",
+    "version": "0.20.4",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B007",
+    "question": "What is the default max_features for RandomForestClassifier in scikit-learn 1.5.2?",
+    "answers": [
+      "sqrt"
+    ],
+    "refs": [
+      "RandomForestClassifier/1.5.2/max_features"
+    ],
+    "category": "version",
+    "split": "dev",
+    "dataset": "B",
+    "version": "1.5.2",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B008",
+    "question": "What is the default max_features for RandomForestClassifier?",
+    "answers": [
+      "auto, sqrt"
+    ],
+    "refs": [
+      "RandomForestClassifier/0.20.4/max_features",
+      "RandomForestClassifier/1.5.2/max_features"
+    ],
+    "category": "conflict",
+    "split": "dev",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B009",
+    "question": "In scikit-learn 1.5.2, what is the default bootstrap of RandomForestRegressor?",
+    "answers": [
+      "True"
+    ],
+    "refs": [
+      "RandomForestRegressor/1.5.2/bootstrap"
+    ],
+    "category": "factual",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B010",
+    "question": "RandomForestRegressor (0.20.4): give the min_samples_leaf constructor default.",
+    "answers": [
+      "1"
+    ],
+    "refs": [
+      "RandomForestRegressor/0.20.4/min_samples_leaf"
+    ],
+    "category": "terminology",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B011",
+    "question": "What is the initial minimum samples in a leaf for RandomForestRegressor in 1.5.2?",
+    "answers": [
+      "1"
+    ],
+    "refs": [
+      "RandomForestRegressor/1.5.2/min_samples_leaf"
+    ],
+    "category": "paraphrase",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B012",
+    "question": "For RandomForestRegressor in 0.20.4, list the defaults of bootstrap and min_samples_leaf, in that order.",
+    "answers": [
+      "True, 1"
+    ],
+    "refs": [
+      "RandomForestRegressor/0.20.4/bootstrap",
+      "RandomForestRegressor/0.20.4/min_samples_leaf"
+    ],
+    "category": "multi",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B013",
+    "question": "What is the default gpu_memory_limit of RandomForestRegressor in 1.5.2?",
+    "answers": [],
+    "refs": [],
+    "category": "missing",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "provisional absence"
+  },
+  {
+    "id": "B014",
+    "question": "What training time in seconds is guaranteed for RandomForestRegressor on a laptop?",
+    "answers": [],
+    "refs": [],
+    "category": "missing",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "provisional absence"
+  },
+  {
+    "id": "B015",
+    "question": "What is the default criterion for RandomForestRegressor in scikit-learn 0.20.4?",
+    "answers": [
+      "mse"
+    ],
+    "refs": [
+      "RandomForestRegressor/0.20.4/criterion"
+    ],
+    "category": "version",
+    "split": "final",
+    "dataset": "B",
+    "version": "0.20.4",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B016",
+    "question": "What is the default criterion for RandomForestRegressor in scikit-learn 1.5.2?",
+    "answers": [
+      "squared_error"
+    ],
+    "refs": [
+      "RandomForestRegressor/1.5.2/criterion"
+    ],
+    "category": "version",
+    "split": "final",
+    "dataset": "B",
+    "version": "1.5.2",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B017",
+    "question": "What is the default criterion for RandomForestRegressor?",
+    "answers": [
+      "mse, squared_error"
+    ],
+    "refs": [
+      "RandomForestRegressor/0.20.4/criterion",
+      "RandomForestRegressor/1.5.2/criterion"
+    ],
+    "category": "conflict",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B018",
+    "question": "What is the default max_features for RandomForestRegressor in scikit-learn 0.20.4?",
+    "answers": [
+      "auto"
+    ],
+    "refs": [
+      "RandomForestRegressor/0.20.4/max_features"
+    ],
+    "category": "version",
+    "split": "final",
+    "dataset": "B",
+    "version": "0.20.4",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B019",
+    "question": "What is the default max_features for RandomForestRegressor in scikit-learn 1.5.2?",
+    "answers": [
+      "1.0"
+    ],
+    "refs": [
+      "RandomForestRegressor/1.5.2/max_features"
+    ],
+    "category": "version",
+    "split": "final",
+    "dataset": "B",
+    "version": "1.5.2",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B020",
+    "question": "What is the default max_features for RandomForestRegressor?",
+    "answers": [
+      "auto, 1.0"
+    ],
+    "refs": [
+      "RandomForestRegressor/0.20.4/max_features",
+      "RandomForestRegressor/1.5.2/max_features"
+    ],
+    "category": "conflict",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B021",
+    "question": "In scikit-learn 1.5.2, what is the default bootstrap of ExtraTreesClassifier?",
+    "answers": [
+      "False"
+    ],
+    "refs": [
+      "ExtraTreesClassifier/1.5.2/bootstrap"
+    ],
+    "category": "factual",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B022",
+    "question": "ExtraTreesClassifier (0.20.4): give the criterion constructor default.",
+    "answers": [
+      "gini"
+    ],
+    "refs": [
+      "ExtraTreesClassifier/0.20.4/criterion"
+    ],
+    "category": "terminology",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B023",
+    "question": "What is the initial split quality measure for ExtraTreesClassifier in 1.5.2?",
+    "answers": [
+      "gini"
+    ],
+    "refs": [
+      "ExtraTreesClassifier/1.5.2/criterion"
+    ],
+    "category": "paraphrase",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B024",
+    "question": "For ExtraTreesClassifier in 0.20.4, list the defaults of bootstrap and criterion, in that order.",
+    "answers": [
+      "False, gini"
+    ],
+    "refs": [
+      "ExtraTreesClassifier/0.20.4/bootstrap",
+      "ExtraTreesClassifier/0.20.4/criterion"
+    ],
+    "category": "multi",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B025",
+    "question": "What is the default gpu_memory_limit of ExtraTreesClassifier in 1.5.2?",
+    "answers": [],
+    "refs": [],
+    "category": "missing",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "provisional absence"
+  },
+  {
+    "id": "B026",
+    "question": "What training time in seconds is guaranteed for ExtraTreesClassifier on a laptop?",
+    "answers": [],
+    "refs": [],
+    "category": "missing",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "provisional absence"
+  },
+  {
+    "id": "B027",
+    "question": "What is the default max_features for ExtraTreesClassifier in scikit-learn 0.20.4?",
+    "answers": [
+      "auto"
+    ],
+    "refs": [
+      "ExtraTreesClassifier/0.20.4/max_features"
+    ],
+    "category": "version",
+    "split": "final",
+    "dataset": "B",
+    "version": "0.20.4",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B028",
+    "question": "What is the default max_features for ExtraTreesClassifier in scikit-learn 1.5.2?",
+    "answers": [
+      "sqrt"
+    ],
+    "refs": [
+      "ExtraTreesClassifier/1.5.2/max_features"
+    ],
+    "category": "version",
+    "split": "final",
+    "dataset": "B",
+    "version": "1.5.2",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B029",
+    "question": "What is the default max_features for ExtraTreesClassifier?",
+    "answers": [
+      "auto, sqrt"
+    ],
+    "refs": [
+      "ExtraTreesClassifier/0.20.4/max_features",
+      "ExtraTreesClassifier/1.5.2/max_features"
+    ],
+    "category": "conflict",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B030",
+    "question": "In scikit-learn 1.5.2, what is the default learning_rate of GradientBoostingClassifier?",
+    "answers": [
+      "0.1"
+    ],
+    "refs": [
+      "GradientBoostingClassifier/1.5.2/learning_rate"
+    ],
+    "category": "factual",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B031",
+    "question": "GradientBoostingClassifier (0.20.4): give the max_depth constructor default.",
+    "answers": [
+      "3"
+    ],
+    "refs": [
+      "GradientBoostingClassifier/0.20.4/max_depth"
+    ],
+    "category": "terminology",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B032",
+    "question": "What is the initial maximum depth per tree for GradientBoostingClassifier in 1.5.2?",
+    "answers": [
+      "3"
+    ],
+    "refs": [
+      "GradientBoostingClassifier/1.5.2/max_depth"
+    ],
+    "category": "paraphrase",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B033",
+    "question": "For GradientBoostingClassifier in 0.20.4, list the defaults of learning_rate and max_depth, in that order.",
+    "answers": [
+      "0.1, 3"
+    ],
+    "refs": [
+      "GradientBoostingClassifier/0.20.4/learning_rate",
+      "GradientBoostingClassifier/0.20.4/max_depth"
+    ],
+    "category": "multi",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B034",
+    "question": "What is the default gpu_memory_limit of GradientBoostingClassifier in 1.5.2?",
+    "answers": [],
+    "refs": [],
+    "category": "missing",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "provisional absence"
+  },
+  {
+    "id": "B035",
+    "question": "What training time in seconds is guaranteed for GradientBoostingClassifier on a laptop?",
+    "answers": [],
+    "refs": [],
+    "category": "missing",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "provisional absence"
+  },
+  {
+    "id": "B036",
+    "question": "What is the default loss for GradientBoostingClassifier in scikit-learn 0.20.4?",
+    "answers": [
+      "deviance"
+    ],
+    "refs": [
+      "GradientBoostingClassifier/0.20.4/loss"
+    ],
+    "category": "version",
+    "split": "final",
+    "dataset": "B",
+    "version": "0.20.4",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B037",
+    "question": "What is the default loss for GradientBoostingClassifier in scikit-learn 1.5.2?",
+    "answers": [
+      "log_loss"
+    ],
+    "refs": [
+      "GradientBoostingClassifier/1.5.2/loss"
+    ],
+    "category": "version",
+    "split": "final",
+    "dataset": "B",
+    "version": "1.5.2",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B038",
+    "question": "What is the default loss for GradientBoostingClassifier?",
+    "answers": [
+      "deviance, log_loss"
+    ],
+    "refs": [
+      "GradientBoostingClassifier/0.20.4/loss",
+      "GradientBoostingClassifier/1.5.2/loss"
+    ],
+    "category": "conflict",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B039",
+    "question": "In scikit-learn 1.5.2, what is the default subsample of GradientBoostingRegressor?",
+    "answers": [
+      "1.0"
+    ],
+    "refs": [
+      "GradientBoostingRegressor/1.5.2/subsample"
+    ],
+    "category": "factual",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B040",
+    "question": "GradientBoostingRegressor (0.20.4): give the learning_rate constructor default.",
+    "answers": [
+      "0.1"
+    ],
+    "refs": [
+      "GradientBoostingRegressor/0.20.4/learning_rate"
+    ],
+    "category": "terminology",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B041",
+    "question": "What is the initial shrinkage factor for GradientBoostingRegressor in 1.5.2?",
+    "answers": [
+      "0.1"
+    ],
+    "refs": [
+      "GradientBoostingRegressor/1.5.2/learning_rate"
+    ],
+    "category": "paraphrase",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B042",
+    "question": "For GradientBoostingRegressor in 0.20.4, list the defaults of subsample and learning_rate, in that order.",
+    "answers": [
+      "1.0, 0.1"
+    ],
+    "refs": [
+      "GradientBoostingRegressor/0.20.4/subsample",
+      "GradientBoostingRegressor/0.20.4/learning_rate"
+    ],
+    "category": "multi",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B043",
+    "question": "What is the default gpu_memory_limit of GradientBoostingRegressor in 1.5.2?",
+    "answers": [],
+    "refs": [],
+    "category": "missing",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "provisional absence"
+  },
+  {
+    "id": "B044",
+    "question": "What training time in seconds is guaranteed for GradientBoostingRegressor on a laptop?",
+    "answers": [],
+    "refs": [],
+    "category": "missing",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "provisional absence"
+  },
+  {
+    "id": "B045",
+    "question": "What is the default loss for GradientBoostingRegressor in scikit-learn 0.20.4?",
+    "answers": [
+      "ls"
+    ],
+    "refs": [
+      "GradientBoostingRegressor/0.20.4/loss"
+    ],
+    "category": "version",
+    "split": "final",
+    "dataset": "B",
+    "version": "0.20.4",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B046",
+    "question": "What is the default loss for GradientBoostingRegressor in scikit-learn 1.5.2?",
+    "answers": [
+      "squared_error"
+    ],
+    "refs": [
+      "GradientBoostingRegressor/1.5.2/loss"
+    ],
+    "category": "version",
+    "split": "final",
+    "dataset": "B",
+    "version": "1.5.2",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B047",
+    "question": "What is the default loss for GradientBoostingRegressor?",
+    "answers": [
+      "ls, squared_error"
+    ],
+    "refs": [
+      "GradientBoostingRegressor/0.20.4/loss",
+      "GradientBoostingRegressor/1.5.2/loss"
+    ],
+    "category": "conflict",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B048",
+    "question": "In scikit-learn 1.5.2, what is the default penalty of LogisticRegression?",
+    "answers": [
+      "l2"
+    ],
+    "refs": [
+      "LogisticRegression/1.5.2/penalty"
+    ],
+    "category": "factual",
+    "split": "dev",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B049",
+    "question": "LogisticRegression (0.20.4): give the max_iter constructor default.",
+    "answers": [
+      "100"
+    ],
+    "refs": [
+      "LogisticRegression/0.20.4/max_iter"
+    ],
+    "category": "terminology",
+    "split": "dev",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B050",
+    "question": "What is the initial iteration limit for LogisticRegression in 1.5.2?",
+    "answers": [
+      "100"
+    ],
+    "refs": [
+      "LogisticRegression/1.5.2/max_iter"
+    ],
+    "category": "paraphrase",
+    "split": "dev",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B051",
+    "question": "For LogisticRegression in 0.20.4, list the defaults of penalty and max_iter, in that order.",
+    "answers": [
+      "l2, 100"
+    ],
+    "refs": [
+      "LogisticRegression/0.20.4/penalty",
+      "LogisticRegression/0.20.4/max_iter"
+    ],
+    "category": "multi",
+    "split": "dev",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B052",
+    "question": "What is the default gpu_memory_limit of LogisticRegression in 1.5.2?",
+    "answers": [],
+    "refs": [],
+    "category": "missing",
+    "split": "dev",
+    "dataset": "B",
+    "version": "",
+    "verification": "provisional absence"
+  },
+  {
+    "id": "B053",
+    "question": "What training time in seconds is guaranteed for LogisticRegression on a laptop?",
+    "answers": [],
+    "refs": [],
+    "category": "missing",
+    "split": "dev",
+    "dataset": "B",
+    "version": "",
+    "verification": "provisional absence"
+  },
+  {
+    "id": "B054",
+    "question": "In scikit-learn 1.5.2, what is the default n_clusters of KMeans?",
+    "answers": [
+      "8"
+    ],
+    "refs": [
+      "KMeans/1.5.2/n_clusters"
+    ],
+    "category": "factual",
+    "split": "dev",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B055",
+    "question": "KMeans (0.20.4): give the max_iter constructor default.",
+    "answers": [
+      "300"
+    ],
+    "refs": [
+      "KMeans/0.20.4/max_iter"
+    ],
+    "category": "terminology",
+    "split": "dev",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B056",
+    "question": "What is the initial iteration limit for KMeans in 1.5.2?",
+    "answers": [
+      "300"
+    ],
+    "refs": [
+      "KMeans/1.5.2/max_iter"
+    ],
+    "category": "paraphrase",
+    "split": "dev",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B057",
+    "question": "For KMeans in 0.20.4, list the defaults of n_clusters and max_iter, in that order.",
+    "answers": [
+      "8, 300"
+    ],
+    "refs": [
+      "KMeans/0.20.4/n_clusters",
+      "KMeans/0.20.4/max_iter"
+    ],
+    "category": "multi",
+    "split": "dev",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B058",
+    "question": "What is the default gpu_memory_limit of KMeans in 1.5.2?",
+    "answers": [],
+    "refs": [],
+    "category": "missing",
+    "split": "dev",
+    "dataset": "B",
+    "version": "",
+    "verification": "provisional absence"
+  },
+  {
+    "id": "B059",
+    "question": "What training time in seconds is guaranteed for KMeans on a laptop?",
+    "answers": [],
+    "refs": [],
+    "category": "missing",
+    "split": "dev",
+    "dataset": "B",
+    "version": "",
+    "verification": "provisional absence"
+  },
+  {
+    "id": "B060",
+    "question": "What is the default n_init for KMeans in scikit-learn 0.20.4?",
+    "answers": [
+      "10"
+    ],
+    "refs": [
+      "KMeans/0.20.4/n_init"
+    ],
+    "category": "version",
+    "split": "dev",
+    "dataset": "B",
+    "version": "0.20.4",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B061",
+    "question": "What is the default n_init for KMeans in scikit-learn 1.5.2?",
+    "answers": [
+      "auto"
+    ],
+    "refs": [
+      "KMeans/1.5.2/n_init"
+    ],
+    "category": "version",
+    "split": "dev",
+    "dataset": "B",
+    "version": "1.5.2",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B062",
+    "question": "What is the default n_init for KMeans?",
+    "answers": [
+      "10, auto"
+    ],
+    "refs": [
+      "KMeans/0.20.4/n_init",
+      "KMeans/1.5.2/n_init"
+    ],
+    "category": "conflict",
+    "split": "dev",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B063",
+    "question": "What is the default algorithm for KMeans in scikit-learn 0.20.4?",
+    "answers": [
+      "auto"
+    ],
+    "refs": [
+      "KMeans/0.20.4/algorithm"
+    ],
+    "category": "version",
+    "split": "dev",
+    "dataset": "B",
+    "version": "0.20.4",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B064",
+    "question": "What is the default algorithm for KMeans in scikit-learn 1.5.2?",
+    "answers": [
+      "lloyd"
+    ],
+    "refs": [
+      "KMeans/1.5.2/algorithm"
+    ],
+    "category": "version",
+    "split": "dev",
+    "dataset": "B",
+    "version": "1.5.2",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B065",
+    "question": "What is the default algorithm for KMeans?",
+    "answers": [
+      "auto, lloyd"
+    ],
+    "refs": [
+      "KMeans/0.20.4/algorithm",
+      "KMeans/1.5.2/algorithm"
+    ],
+    "category": "conflict",
+    "split": "dev",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B066",
+    "question": "In scikit-learn 1.5.2, what is the default kernel of SVC?",
+    "answers": [
+      "rbf"
+    ],
+    "refs": [
+      "SVC/1.5.2/kernel"
+    ],
+    "category": "factual",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B067",
+    "question": "SVC (0.20.4): give the degree constructor default.",
+    "answers": [
+      "3"
+    ],
+    "refs": [
+      "SVC/0.20.4/degree"
+    ],
+    "category": "terminology",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B068",
+    "question": "What is the initial polynomial kernel degree for SVC in 1.5.2?",
+    "answers": [
+      "3"
+    ],
+    "refs": [
+      "SVC/1.5.2/degree"
+    ],
+    "category": "paraphrase",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B069",
+    "question": "For SVC in 0.20.4, list the defaults of kernel and degree, in that order.",
+    "answers": [
+      "rbf, 3"
+    ],
+    "refs": [
+      "SVC/0.20.4/kernel",
+      "SVC/0.20.4/degree"
+    ],
+    "category": "multi",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B070",
+    "question": "What is the default gpu_memory_limit of SVC in 1.5.2?",
+    "answers": [],
+    "refs": [],
+    "category": "missing",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "provisional absence"
+  },
+  {
+    "id": "B071",
+    "question": "What training time in seconds is guaranteed for SVC on a laptop?",
+    "answers": [],
+    "refs": [],
+    "category": "missing",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "provisional absence"
+  },
+  {
+    "id": "B072",
+    "question": "In scikit-learn 1.5.2, what is the default whiten of PCA?",
+    "answers": [
+      "False"
+    ],
+    "refs": [
+      "PCA/1.5.2/whiten"
+    ],
+    "category": "factual",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B073",
+    "question": "PCA (0.20.4): give the svd_solver constructor default.",
+    "answers": [
+      "auto"
+    ],
+    "refs": [
+      "PCA/0.20.4/svd_solver"
+    ],
+    "category": "terminology",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B074",
+    "question": "What is the initial singular value decomposition solver for PCA in 1.5.2?",
+    "answers": [
+      "auto"
+    ],
+    "refs": [
+      "PCA/1.5.2/svd_solver"
+    ],
+    "category": "paraphrase",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B075",
+    "question": "For PCA in 0.20.4, list the defaults of whiten and svd_solver, in that order.",
+    "answers": [
+      "False, auto"
+    ],
+    "refs": [
+      "PCA/0.20.4/whiten",
+      "PCA/0.20.4/svd_solver"
+    ],
+    "category": "multi",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B076",
+    "question": "What is the default gpu_memory_limit of PCA in 1.5.2?",
+    "answers": [],
+    "refs": [],
+    "category": "missing",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "provisional absence"
+  },
+  {
+    "id": "B077",
+    "question": "What training time in seconds is guaranteed for PCA on a laptop?",
+    "answers": [],
+    "refs": [],
+    "category": "missing",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "provisional absence"
+  },
+  {
+    "id": "B078",
+    "question": "In scikit-learn 1.5.2, what is the default perplexity of TSNE?",
+    "answers": [
+      "30.0"
+    ],
+    "refs": [
+      "TSNE/1.5.2/perplexity"
+    ],
+    "category": "factual",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B079",
+    "question": "TSNE (0.20.4): give the n_components constructor default.",
+    "answers": [
+      "2"
+    ],
+    "refs": [
+      "TSNE/0.20.4/n_components"
+    ],
+    "category": "terminology",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B080",
+    "question": "What is the initial number of output dimensions for TSNE in 1.5.2?",
+    "answers": [
+      "2"
+    ],
+    "refs": [
+      "TSNE/1.5.2/n_components"
+    ],
+    "category": "paraphrase",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B081",
+    "question": "For TSNE in 0.20.4, list the defaults of perplexity and n_components, in that order.",
+    "answers": [
+      "30.0, 2"
+    ],
+    "refs": [
+      "TSNE/0.20.4/perplexity",
+      "TSNE/0.20.4/n_components"
+    ],
+    "category": "multi",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B082",
+    "question": "What is the default gpu_memory_limit of TSNE in 1.5.2?",
+    "answers": [],
+    "refs": [],
+    "category": "missing",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "provisional absence"
+  },
+  {
+    "id": "B083",
+    "question": "What training time in seconds is guaranteed for TSNE on a laptop?",
+    "answers": [],
+    "refs": [],
+    "category": "missing",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "provisional absence"
+  },
+  {
+    "id": "B084",
+    "question": "What is the default learning_rate for TSNE in scikit-learn 0.20.4?",
+    "answers": [
+      "200.0"
+    ],
+    "refs": [
+      "TSNE/0.20.4/learning_rate"
+    ],
+    "category": "version",
+    "split": "final",
+    "dataset": "B",
+    "version": "0.20.4",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B085",
+    "question": "What is the default learning_rate for TSNE in scikit-learn 1.5.2?",
+    "answers": [
+      "auto"
+    ],
+    "refs": [
+      "TSNE/1.5.2/learning_rate"
+    ],
+    "category": "version",
+    "split": "final",
+    "dataset": "B",
+    "version": "1.5.2",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B086",
+    "question": "What is the default learning_rate for TSNE?",
+    "answers": [
+      "200.0, auto"
+    ],
+    "refs": [
+      "TSNE/0.20.4/learning_rate",
+      "TSNE/1.5.2/learning_rate"
+    ],
+    "category": "conflict",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B087",
+    "question": "What is the default init for TSNE in scikit-learn 0.20.4?",
+    "answers": [
+      "random"
+    ],
+    "refs": [
+      "TSNE/0.20.4/init"
+    ],
+    "category": "version",
+    "split": "final",
+    "dataset": "B",
+    "version": "0.20.4",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B088",
+    "question": "What is the default init for TSNE in scikit-learn 1.5.2?",
+    "answers": [
+      "pca"
+    ],
+    "refs": [
+      "TSNE/1.5.2/init"
+    ],
+    "category": "version",
+    "split": "final",
+    "dataset": "B",
+    "version": "1.5.2",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B089",
+    "question": "What is the default init for TSNE?",
+    "answers": [
+      "random, pca"
+    ],
+    "refs": [
+      "TSNE/0.20.4/init",
+      "TSNE/1.5.2/init"
+    ],
+    "category": "conflict",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B090",
+    "question": "In scikit-learn 1.5.2, what is the default activation of MLPClassifier?",
+    "answers": [
+      "relu"
+    ],
+    "refs": [
+      "MLPClassifier/1.5.2/activation"
+    ],
+    "category": "factual",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B091",
+    "question": "MLPClassifier (0.20.4): give the solver constructor default.",
+    "answers": [
+      "adam"
+    ],
+    "refs": [
+      "MLPClassifier/0.20.4/solver"
+    ],
+    "category": "terminology",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B092",
+    "question": "What is the initial weight optimizer for MLPClassifier in 1.5.2?",
+    "answers": [
+      "adam"
+    ],
+    "refs": [
+      "MLPClassifier/1.5.2/solver"
+    ],
+    "category": "paraphrase",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B093",
+    "question": "For MLPClassifier in 0.20.4, list the defaults of activation and solver, in that order.",
+    "answers": [
+      "relu, adam"
+    ],
+    "refs": [
+      "MLPClassifier/0.20.4/activation",
+      "MLPClassifier/0.20.4/solver"
+    ],
+    "category": "multi",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B094",
+    "question": "What is the default gpu_memory_limit of MLPClassifier in 1.5.2?",
+    "answers": [],
+    "refs": [],
+    "category": "missing",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "provisional absence"
+  },
+  {
+    "id": "B095",
+    "question": "What training time in seconds is guaranteed for MLPClassifier on a laptop?",
+    "answers": [],
+    "refs": [],
+    "category": "missing",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "provisional absence"
+  },
+  {
+    "id": "B096",
+    "question": "In scikit-learn 1.5.2, what is the default splitter of DecisionTreeClassifier?",
+    "answers": [
+      "best"
+    ],
+    "refs": [
+      "DecisionTreeClassifier/1.5.2/splitter"
+    ],
+    "category": "factual",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B097",
+    "question": "DecisionTreeClassifier (0.20.4): give the criterion constructor default.",
+    "answers": [
+      "gini"
+    ],
+    "refs": [
+      "DecisionTreeClassifier/0.20.4/criterion"
+    ],
+    "category": "terminology",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B098",
+    "question": "What is the initial split quality measure for DecisionTreeClassifier in 1.5.2?",
+    "answers": [
+      "gini"
+    ],
+    "refs": [
+      "DecisionTreeClassifier/1.5.2/criterion"
+    ],
+    "category": "paraphrase",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B099",
+    "question": "For DecisionTreeClassifier in 0.20.4, list the defaults of splitter and criterion, in that order.",
+    "answers": [
+      "best, gini"
+    ],
+    "refs": [
+      "DecisionTreeClassifier/0.20.4/splitter",
+      "DecisionTreeClassifier/0.20.4/criterion"
+    ],
+    "category": "multi",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B100",
+    "question": "What is the default gpu_memory_limit of DecisionTreeClassifier in 1.5.2?",
+    "answers": [],
+    "refs": [],
+    "category": "missing",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "provisional absence"
+  },
+  {
+    "id": "B101",
+    "question": "What training time in seconds is guaranteed for DecisionTreeClassifier on a laptop?",
+    "answers": [],
+    "refs": [],
+    "category": "missing",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "provisional absence"
+  },
+  {
+    "id": "B102",
+    "question": "In scikit-learn 1.5.2, what is the default alpha of Lasso?",
+    "answers": [
+      "1.0"
+    ],
+    "refs": [
+      "Lasso/1.5.2/alpha"
+    ],
+    "category": "factual",
+    "split": "dev",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B103",
+    "question": "Lasso (0.20.4): give the max_iter constructor default.",
+    "answers": [
+      "1000"
+    ],
+    "refs": [
+      "Lasso/0.20.4/max_iter"
+    ],
+    "category": "terminology",
+    "split": "dev",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B104",
+    "question": "What is the initial iteration limit for Lasso in 1.5.2?",
+    "answers": [
+      "1000"
+    ],
+    "refs": [
+      "Lasso/1.5.2/max_iter"
+    ],
+    "category": "paraphrase",
+    "split": "dev",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B105",
+    "question": "For Lasso in 0.20.4, list the defaults of alpha and max_iter, in that order.",
+    "answers": [
+      "1.0, 1000"
+    ],
+    "refs": [
+      "Lasso/0.20.4/alpha",
+      "Lasso/0.20.4/max_iter"
+    ],
+    "category": "multi",
+    "split": "dev",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B106",
+    "question": "What is the default gpu_memory_limit of Lasso in 1.5.2?",
+    "answers": [],
+    "refs": [],
+    "category": "missing",
+    "split": "dev",
+    "dataset": "B",
+    "version": "",
+    "verification": "provisional absence"
+  },
+  {
+    "id": "B107",
+    "question": "What training time in seconds is guaranteed for Lasso on a laptop?",
+    "answers": [],
+    "refs": [],
+    "category": "missing",
+    "split": "dev",
+    "dataset": "B",
+    "version": "",
+    "verification": "provisional absence"
+  },
+  {
+    "id": "B108",
+    "question": "In scikit-learn 1.5.2, what is the default solver of Ridge?",
+    "answers": [
+      "auto"
+    ],
+    "refs": [
+      "Ridge/1.5.2/solver"
+    ],
+    "category": "factual",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B109",
+    "question": "Ridge (0.20.4): give the fit_intercept constructor default.",
+    "answers": [
+      "True"
+    ],
+    "refs": [
+      "Ridge/0.20.4/fit_intercept"
+    ],
+    "category": "terminology",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B110",
+    "question": "What is the initial flag for fitting an intercept for Ridge in 1.5.2?",
+    "answers": [
+      "True"
+    ],
+    "refs": [
+      "Ridge/1.5.2/fit_intercept"
+    ],
+    "category": "paraphrase",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B111",
+    "question": "For Ridge in 0.20.4, list the defaults of solver and fit_intercept, in that order.",
+    "answers": [
+      "auto, True"
+    ],
+    "refs": [
+      "Ridge/0.20.4/solver",
+      "Ridge/0.20.4/fit_intercept"
+    ],
+    "category": "multi",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B112",
+    "question": "What is the default gpu_memory_limit of Ridge in 1.5.2?",
+    "answers": [],
+    "refs": [],
+    "category": "missing",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "provisional absence"
+  },
+  {
+    "id": "B113",
+    "question": "What training time in seconds is guaranteed for Ridge on a laptop?",
+    "answers": [],
+    "refs": [],
+    "category": "missing",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "provisional absence"
+  },
+  {
+    "id": "B114",
+    "question": "What is the default tol for Ridge in scikit-learn 0.20.4?",
+    "answers": [
+      "0.001"
+    ],
+    "refs": [
+      "Ridge/0.20.4/tol"
+    ],
+    "category": "version",
+    "split": "final",
+    "dataset": "B",
+    "version": "0.20.4",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B115",
+    "question": "What is the default tol for Ridge in scikit-learn 1.5.2?",
+    "answers": [
+      "0.0001"
+    ],
+    "refs": [
+      "Ridge/1.5.2/tol"
+    ],
+    "category": "version",
+    "split": "final",
+    "dataset": "B",
+    "version": "1.5.2",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B116",
+    "question": "What is the default tol for Ridge?",
+    "answers": [
+      "0.001, 0.0001"
+    ],
+    "refs": [
+      "Ridge/0.20.4/tol",
+      "Ridge/1.5.2/tol"
+    ],
+    "category": "conflict",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B117",
+    "question": "In scikit-learn 1.5.2, what is the default n_neighbors of KNeighborsClassifier?",
+    "answers": [
+      "5"
+    ],
+    "refs": [
+      "KNeighborsClassifier/1.5.2/n_neighbors"
+    ],
+    "category": "factual",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B118",
+    "question": "KNeighborsClassifier (0.20.4): give the metric constructor default.",
+    "answers": [
+      "minkowski"
+    ],
+    "refs": [
+      "KNeighborsClassifier/0.20.4/metric"
+    ],
+    "category": "terminology",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B119",
+    "question": "What is the initial distance metric for KNeighborsClassifier in 1.5.2?",
+    "answers": [
+      "minkowski"
+    ],
+    "refs": [
+      "KNeighborsClassifier/1.5.2/metric"
+    ],
+    "category": "paraphrase",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B120",
+    "question": "For KNeighborsClassifier in 0.20.4, list the defaults of n_neighbors and metric, in that order.",
+    "answers": [
+      "5, minkowski"
+    ],
+    "refs": [
+      "KNeighborsClassifier/0.20.4/n_neighbors",
+      "KNeighborsClassifier/0.20.4/metric"
+    ],
+    "category": "multi",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B121",
+    "question": "What is the default gpu_memory_limit of KNeighborsClassifier in 1.5.2?",
+    "answers": [],
+    "refs": [],
+    "category": "missing",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "provisional absence"
+  },
+  {
+    "id": "B122",
+    "question": "What training time in seconds is guaranteed for KNeighborsClassifier on a laptop?",
+    "answers": [],
+    "refs": [],
+    "category": "missing",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "provisional absence"
+  },
+  {
+    "id": "B123",
+    "question": "In scikit-learn 1.5.2, what is the default copy of StandardScaler?",
+    "answers": [
+      "True"
+    ],
+    "refs": [
+      "StandardScaler/1.5.2/copy"
+    ],
+    "category": "factual",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B124",
+    "question": "StandardScaler (0.20.4): give the with_mean constructor default.",
+    "answers": [
+      "True"
+    ],
+    "refs": [
+      "StandardScaler/0.20.4/with_mean"
+    ],
+    "category": "terminology",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B125",
+    "question": "What is the initial centering flag for StandardScaler in 1.5.2?",
+    "answers": [
+      "True"
+    ],
+    "refs": [
+      "StandardScaler/1.5.2/with_mean"
+    ],
+    "category": "paraphrase",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B126",
+    "question": "For StandardScaler in 0.20.4, list the defaults of copy and with_mean, in that order.",
+    "answers": [
+      "True, True"
+    ],
+    "refs": [
+      "StandardScaler/0.20.4/copy",
+      "StandardScaler/0.20.4/with_mean"
+    ],
+    "category": "multi",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "AST checked"
+  },
+  {
+    "id": "B127",
+    "question": "What is the default gpu_memory_limit of StandardScaler in 1.5.2?",
+    "answers": [],
+    "refs": [],
+    "category": "missing",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "provisional absence"
+  },
+  {
+    "id": "B128",
+    "question": "What training time in seconds is guaranteed for StandardScaler on a laptop?",
+    "answers": [],
+    "refs": [],
+    "category": "missing",
+    "split": "final",
+    "dataset": "B",
+    "version": "",
+    "verification": "provisional absence"
+  }
+]

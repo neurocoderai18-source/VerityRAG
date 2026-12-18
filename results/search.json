@@ -1,0 +1,1703 @@
+[
+ {
+  "dataset": "A",
+  "id": "56ddde6b9a695914005b9628",
+  "split": "dev",
+  "category": "span",
+  "faiss_ms": 0.07449998520314693,
+  "numpy_ms": 0.10799994925037026,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "A",
+  "id": "5ad39d53604f3c001a3fe8d1",
+  "split": "dev",
+  "category": "impossible",
+  "faiss_ms": 0.07270002970471978,
+  "numpy_ms": 0.07740000728517771,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "A",
+  "id": "56dddf4066d3e219004dad5f",
+  "split": "dev",
+  "category": "span",
+  "faiss_ms": 0.06029999349266291,
+  "numpy_ms": 0.0675999908708036,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "A",
+  "id": "5ad3a266604f3c001a3fea27",
+  "split": "dev",
+  "category": "impossible",
+  "faiss_ms": 0.05269999383017421,
+  "numpy_ms": 0.04680000711232424,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "A",
+  "id": "56dde0379a695914005b9636",
+  "split": "dev",
+  "category": "span",
+  "faiss_ms": 0.0640999642200768,
+  "numpy_ms": 0.062000006437301636,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "A",
+  "id": "5ad3ab70604f3c001a3feb89",
+  "split": "dev",
+  "category": "impossible",
+  "faiss_ms": 0.05139998393133283,
+  "numpy_ms": 0.05319999763742089,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "A",
+  "id": "56e16182e3433e1400422e28",
+  "split": "dev",
+  "category": "span",
+  "faiss_ms": 0.06970000686123967,
+  "numpy_ms": 0.07229996845126152,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "A",
+  "id": "5ad5316b5b96ef001a10ab72",
+  "split": "dev",
+  "category": "impossible",
+  "faiss_ms": 0.06350001785904169,
+  "numpy_ms": 0.0675999908708036,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "A",
+  "id": "56e16839cd28a01900c67887",
+  "split": "dev",
+  "category": "span",
+  "faiss_ms": 0.06130000110715628,
+  "numpy_ms": 0.06180000491440296,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "A",
+  "id": "5ad532575b96ef001a10ab7c",
+  "split": "dev",
+  "category": "impossible",
+  "faiss_ms": 0.06029999349266291,
+  "numpy_ms": 0.05929998587816954,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "A",
+  "id": "56e17644e3433e1400422f40",
+  "split": "dev",
+  "category": "span",
+  "faiss_ms": 0.05390000296756625,
+  "numpy_ms": 0.0467000063508749,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "A",
+  "id": "5ad5344b5b96ef001a10ab86",
+  "split": "dev",
+  "category": "impossible",
+  "faiss_ms": 0.04930002614855766,
+  "numpy_ms": 0.0467000063508749,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "A",
+  "id": "5705e26d75f01819005e76d4",
+  "split": "dev",
+  "category": "span",
+  "faiss_ms": 0.05360000068321824,
+  "numpy_ms": 0.05199998850002885,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "A",
+  "id": "5ad0178577cf76001a68698a",
+  "split": "dev",
+  "category": "impossible",
+  "faiss_ms": 0.06160000339150429,
+  "numpy_ms": 0.04740001168102026,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "A",
+  "id": "5705e33f52bb89140068964c",
+  "split": "dev",
+  "category": "span",
+  "faiss_ms": 0.05259999306872487,
+  "numpy_ms": 0.0570000265724957,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "A",
+  "id": "5ad0185a77cf76001a6869b8",
+  "split": "dev",
+  "category": "impossible",
+  "faiss_ms": 0.057699973694980145,
+  "numpy_ms": 0.05339999916031957,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "A",
+  "id": "5705e3f252bb89140068966a",
+  "split": "dev",
+  "category": "span",
+  "faiss_ms": 0.049799971748143435,
+  "numpy_ms": 0.04539999645203352,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "A",
+  "id": "5ad01a6277cf76001a686a0c",
+  "split": "dev",
+  "category": "impossible",
+  "faiss_ms": 0.06859999848529696,
+  "numpy_ms": 0.05400000372901559,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "A",
+  "id": "57092322efce8f15003a7db0",
+  "split": "final",
+  "category": "span",
+  "faiss_ms": 0.06649998249486089,
+  "numpy_ms": 0.0847000046633184,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "A",
+  "id": "5a2c08aebfd06b001a5ae989",
+  "split": "final",
+  "category": "impossible",
+  "faiss_ms": 0.05030003376305103,
+  "numpy_ms": 0.041700026486068964,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "A",
+  "id": "57094a79efce8f15003a7dc4",
+  "split": "final",
+  "category": "span",
+  "faiss_ms": 0.04919996717944741,
+  "numpy_ms": 0.03880000440403819,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "A",
+  "id": "5a2c0c2fbfd06b001a5ae99b",
+  "split": "final",
+  "category": "impossible",
+  "faiss_ms": 0.04989997250959277,
+  "numpy_ms": 0.04640000406652689,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "A",
+  "id": "57094b4f9928a814004714f6",
+  "split": "final",
+  "category": "span",
+  "faiss_ms": 0.05119998240843415,
+  "numpy_ms": 0.06340001709759235,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "A",
+  "id": "5a2c14b4bfd06b001a5ae9d3",
+  "split": "final",
+  "category": "impossible",
+  "faiss_ms": 0.049799971748143435,
+  "numpy_ms": 0.046600005589425564,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "A",
+  "id": "570d2417fed7b91900d45c3d",
+  "split": "final",
+  "category": "span",
+  "faiss_ms": 0.04989997250959277,
+  "numpy_ms": 0.04090002039447427,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "A",
+  "id": "5a6374de68151a001a9222e6",
+  "split": "final",
+  "category": "impossible",
+  "faiss_ms": 0.058100034948438406,
+  "numpy_ms": 0.06009999196976423,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "A",
+  "id": "570d2556fed7b91900d45c47",
+  "split": "final",
+  "category": "span",
+  "faiss_ms": 0.05099998088553548,
+  "numpy_ms": 0.04369998350739479,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "A",
+  "id": "5a637a8868151a001a922304",
+  "split": "final",
+  "category": "impossible",
+  "faiss_ms": 0.04989997250959277,
+  "numpy_ms": 0.043899985030293465,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "A",
+  "id": "570d26efb3d812140066d48f",
+  "split": "final",
+  "category": "span",
+  "faiss_ms": 0.05679996684193611,
+  "numpy_ms": 0.053800002206116915,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "A",
+  "id": "5a637f8768151a001a922318",
+  "split": "final",
+  "category": "impossible",
+  "faiss_ms": 0.062000006437301636,
+  "numpy_ms": 0.06059999577701092,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "A",
+  "id": "57105da9a58dae1900cd699e",
+  "split": "final",
+  "category": "span",
+  "faiss_ms": 0.057699973694980145,
+  "numpy_ms": 0.04360004095360637,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "A",
+  "id": "5ad23fded7d075001a4288fc",
+  "split": "final",
+  "category": "impossible",
+  "faiss_ms": 0.054100004490464926,
+  "numpy_ms": 0.049499969463795424,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "A",
+  "id": "57106185b654c5140001f8db",
+  "split": "final",
+  "category": "span",
+  "faiss_ms": 0.05540001438930631,
+  "numpy_ms": 0.05660002352669835,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "A",
+  "id": "5ad241c7d7d075001a428978",
+  "split": "final",
+  "category": "impossible",
+  "faiss_ms": 0.05759997293353081,
+  "numpy_ms": 0.0523999915458262,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "A",
+  "id": "57106644b654c5140001f8e5",
+  "split": "final",
+  "category": "span",
+  "faiss_ms": 0.05959998816251755,
+  "numpy_ms": 0.05690002581104636,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "A",
+  "id": "5ad243abd7d075001a428a10",
+  "split": "final",
+  "category": "impossible",
+  "faiss_ms": 0.08319999324157834,
+  "numpy_ms": 0.043599982745945454,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "A",
+  "id": "57112686b654c5140001fbd3",
+  "split": "final",
+  "category": "span",
+  "faiss_ms": 0.04950002767145634,
+  "numpy_ms": 0.04989997250959277,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "A",
+  "id": "5ad3bd8f604f3c001a3fef2d",
+  "split": "final",
+  "category": "impossible",
+  "faiss_ms": 0.0523999915458262,
+  "numpy_ms": 0.048799964133650064,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "A",
+  "id": "571126dfa58dae1900cd6cb2",
+  "split": "final",
+  "category": "span",
+  "faiss_ms": 0.05040003452450037,
+  "numpy_ms": 0.042000028770416975,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "A",
+  "id": "5ad3c637604f3c001a3ff017",
+  "split": "final",
+  "category": "impossible",
+  "faiss_ms": 0.058100034948438406,
+  "numpy_ms": 0.04179996903985739,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "A",
+  "id": "571127a5a58dae1900cd6cc4",
+  "split": "final",
+  "category": "span",
+  "faiss_ms": 0.05879998207092285,
+  "numpy_ms": 0.055100012104958296,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "A",
+  "id": "5ad3cd43604f3c001a3ff183",
+  "split": "final",
+  "category": "impossible",
+  "faiss_ms": 0.051499984692782164,
+  "numpy_ms": 0.048600020818412304,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "A",
+  "id": "571a484210f8ca1400304fbd",
+  "split": "final",
+  "category": "span",
+  "faiss_ms": 0.06290001329034567,
+  "numpy_ms": 0.06059999577701092,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "A",
+  "id": "5ad21646d7d075001a4283c4",
+  "split": "final",
+  "category": "impossible",
+  "faiss_ms": 0.05240004975348711,
+  "numpy_ms": 0.049400026910007,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "A",
+  "id": "571a49de4faf5e1900b8a94a",
+  "split": "final",
+  "category": "span",
+  "faiss_ms": 0.048399961087852716,
+  "numpy_ms": 0.036699988413602114,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "A",
+  "id": "5ad21e1ad7d075001a42846e",
+  "split": "final",
+  "category": "impossible",
+  "faiss_ms": 0.056200020480901,
+  "numpy_ms": 0.058500037994235754,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "A",
+  "id": "571a4b0f10f8ca1400304fd5",
+  "split": "final",
+  "category": "span",
+  "faiss_ms": 0.050799979362636805,
+  "numpy_ms": 0.04610000178217888,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "A",
+  "id": "5ad22a95d7d075001a4285da",
+  "split": "final",
+  "category": "impossible",
+  "faiss_ms": 0.052799994591623545,
+  "numpy_ms": 0.04469999112188816,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "A",
+  "id": "5725b33f6a3fe71400b8952d",
+  "split": "final",
+  "category": "span",
+  "faiss_ms": 0.04850002005696297,
+  "numpy_ms": 0.040000013541430235,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "A",
+  "id": "5a38a8d2a4b263001a8c1875",
+  "split": "final",
+  "category": "impossible",
+  "faiss_ms": 0.05440000677481294,
+  "numpy_ms": 0.05749997217208147,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "A",
+  "id": "5725b5a689a1e219009abd28",
+  "split": "final",
+  "category": "span",
+  "faiss_ms": 0.051799986977130175,
+  "numpy_ms": 0.04930002614855766,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "A",
+  "id": "5a38aa28a4b263001a8c187f",
+  "split": "final",
+  "category": "impossible",
+  "faiss_ms": 0.05019997479394078,
+  "numpy_ms": 0.03850000211969018,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "A",
+  "id": "5725b76389a1e219009abd4a",
+  "split": "final",
+  "category": "span",
+  "faiss_ms": 0.05000003147870302,
+  "numpy_ms": 0.04329998046159744,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "A",
+  "id": "5a38ab9fa4b263001a8c1889",
+  "split": "final",
+  "category": "impossible",
+  "faiss_ms": 0.051499984692782164,
+  "numpy_ms": 0.045599997974932194,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "A",
+  "id": "5725b7f389a1e219009abd5d",
+  "split": "final",
+  "category": "span",
+  "faiss_ms": 0.05259999306872487,
+  "numpy_ms": 0.05579995922744274,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "A",
+  "id": "5ad108f9645df0001a2d0a74",
+  "split": "final",
+  "category": "impossible",
+  "faiss_ms": 0.05829997826367617,
+  "numpy_ms": 0.0543000060133636,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "A",
+  "id": "5725bbec271a42140099d0d1",
+  "split": "final",
+  "category": "span",
+  "faiss_ms": 0.053800002206116915,
+  "numpy_ms": 0.0399000127799809,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "A",
+  "id": "5ad10e0f645df0001a2d0b72",
+  "split": "final",
+  "category": "impossible",
+  "faiss_ms": 0.047799956519156694,
+  "numpy_ms": 0.038300000596791506,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "A",
+  "id": "5725c743ec44d21400f3d549",
+  "split": "final",
+  "category": "span",
+  "faiss_ms": 0.0675999908708036,
+  "numpy_ms": 0.052499992307275534,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "A",
+  "id": "5ad10ece645df0001a2d0b98",
+  "split": "final",
+  "category": "impossible",
+  "faiss_ms": 0.05929998587816954,
+  "numpy_ms": 0.12740003876388073,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B000",
+  "split": "dev",
+  "category": "factual",
+  "faiss_ms": 0.07479998748749495,
+  "numpy_ms": 0.08950004121288657,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B001",
+  "split": "dev",
+  "category": "terminology",
+  "faiss_ms": 0.08949998300522566,
+  "numpy_ms": 0.09619997581467032,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B002",
+  "split": "dev",
+  "category": "paraphrase",
+  "faiss_ms": 0.07969996659085155,
+  "numpy_ms": 0.0969000393524766,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B003",
+  "split": "dev",
+  "category": "multi",
+  "faiss_ms": 0.09779998799785972,
+  "numpy_ms": 0.11439999798312783,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B004",
+  "split": "dev",
+  "category": "missing",
+  "faiss_ms": 0.08890003664419055,
+  "numpy_ms": 0.1047999830916524,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B005",
+  "split": "dev",
+  "category": "missing",
+  "faiss_ms": 0.08259998867288232,
+  "numpy_ms": 0.10299996938556433,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B006",
+  "split": "dev",
+  "category": "version",
+  "faiss_ms": 0.1086000120267272,
+  "numpy_ms": 0.096399977337569,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B007",
+  "split": "dev",
+  "category": "version",
+  "faiss_ms": 0.0801000278443098,
+  "numpy_ms": 0.09499996667727828,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B008",
+  "split": "dev",
+  "category": "conflict",
+  "faiss_ms": 0.10369997471570969,
+  "numpy_ms": 0.1306000049225986,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B009",
+  "split": "final",
+  "category": "factual",
+  "faiss_ms": 0.10000000474974513,
+  "numpy_ms": 0.11480000102892518,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B010",
+  "split": "final",
+  "category": "terminology",
+  "faiss_ms": 0.10150001617148519,
+  "numpy_ms": 0.11699995957314968,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B011",
+  "split": "final",
+  "category": "paraphrase",
+  "faiss_ms": 0.09740004315972328,
+  "numpy_ms": 0.132500019390136,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B012",
+  "split": "final",
+  "category": "multi",
+  "faiss_ms": 0.08969998452812433,
+  "numpy_ms": 0.11309998808428645,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B013",
+  "split": "final",
+  "category": "missing",
+  "faiss_ms": 0.08189998334273696,
+  "numpy_ms": 0.10599999222904444,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B014",
+  "split": "final",
+  "category": "missing",
+  "faiss_ms": 0.09669997962191701,
+  "numpy_ms": 0.1270999782718718,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B015",
+  "split": "final",
+  "category": "version",
+  "faiss_ms": 0.08819997310638428,
+  "numpy_ms": 0.10740000288933516,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B016",
+  "split": "final",
+  "category": "version",
+  "faiss_ms": 0.08150003850460052,
+  "numpy_ms": 0.09620003402233124,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B017",
+  "split": "final",
+  "category": "conflict",
+  "faiss_ms": 0.09480002336204052,
+  "numpy_ms": 0.12729997979477048,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B018",
+  "split": "final",
+  "category": "version",
+  "faiss_ms": 0.09950000094249845,
+  "numpy_ms": 0.12199999764561653,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B019",
+  "split": "final",
+  "category": "version",
+  "faiss_ms": 0.09320001117885113,
+  "numpy_ms": 0.12310000602155924,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B020",
+  "split": "final",
+  "category": "conflict",
+  "faiss_ms": 0.08440000237897038,
+  "numpy_ms": 0.0990999978967011,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B021",
+  "split": "final",
+  "category": "factual",
+  "faiss_ms": 0.0901000457815826,
+  "numpy_ms": 0.10430003749206662,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B022",
+  "split": "final",
+  "category": "terminology",
+  "faiss_ms": 0.07909996202215552,
+  "numpy_ms": 0.0942000187933445,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B023",
+  "split": "final",
+  "category": "paraphrase",
+  "faiss_ms": 0.09060004958882928,
+  "numpy_ms": 0.09960000170394778,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B024",
+  "split": "final",
+  "category": "multi",
+  "faiss_ms": 0.08690002141520381,
+  "numpy_ms": 0.09779998799785972,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B025",
+  "split": "final",
+  "category": "missing",
+  "faiss_ms": 0.08059997344389558,
+  "numpy_ms": 0.09660003706812859,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B026",
+  "split": "final",
+  "category": "missing",
+  "faiss_ms": 0.09380001574754715,
+  "numpy_ms": 0.1134999911300838,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B027",
+  "split": "final",
+  "category": "version",
+  "faiss_ms": 0.09169999975711107,
+  "numpy_ms": 0.11279998579993844,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B028",
+  "split": "final",
+  "category": "version",
+  "faiss_ms": 0.08019997039809823,
+  "numpy_ms": 0.09710004087537527,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B029",
+  "split": "final",
+  "category": "conflict",
+  "faiss_ms": 0.0790000194683671,
+  "numpy_ms": 0.09319995297119021,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B030",
+  "split": "final",
+  "category": "factual",
+  "faiss_ms": 0.1097000204026699,
+  "numpy_ms": 0.1314000110141933,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B031",
+  "split": "final",
+  "category": "terminology",
+  "faiss_ms": 0.08339999476447701,
+  "numpy_ms": 0.09689998114481568,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B032",
+  "split": "final",
+  "category": "paraphrase",
+  "faiss_ms": 0.08139997953549027,
+  "numpy_ms": 0.09970000246539712,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B033",
+  "split": "final",
+  "category": "multi",
+  "faiss_ms": 0.0838999985717237,
+  "numpy_ms": 0.0990999978967011,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B034",
+  "split": "final",
+  "category": "missing",
+  "faiss_ms": 0.08299999171867967,
+  "numpy_ms": 0.09789998875930905,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B035",
+  "split": "final",
+  "category": "missing",
+  "faiss_ms": 0.10260002454742789,
+  "numpy_ms": 0.11889997404068708,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B036",
+  "split": "final",
+  "category": "version",
+  "faiss_ms": 0.08560001151636243,
+  "numpy_ms": 0.12320000678300858,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B037",
+  "split": "final",
+  "category": "version",
+  "faiss_ms": 0.0953000271692872,
+  "numpy_ms": 0.12430001515895128,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B038",
+  "split": "final",
+  "category": "conflict",
+  "faiss_ms": 0.08369999704882503,
+  "numpy_ms": 0.12669997522607446,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B039",
+  "split": "final",
+  "category": "factual",
+  "faiss_ms": 0.0798000255599618,
+  "numpy_ms": 0.10710000060498714,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B040",
+  "split": "final",
+  "category": "terminology",
+  "faiss_ms": 0.08050003089010715,
+  "numpy_ms": 0.11350004933774471,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B041",
+  "split": "final",
+  "category": "paraphrase",
+  "faiss_ms": 0.08149998029693961,
+  "numpy_ms": 0.11299998732283711,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B042",
+  "split": "final",
+  "category": "multi",
+  "faiss_ms": 0.09819999104365706,
+  "numpy_ms": 0.11480000102892518,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B043",
+  "split": "final",
+  "category": "missing",
+  "faiss_ms": 0.08899997919797897,
+  "numpy_ms": 0.11840002844110131,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B044",
+  "split": "final",
+  "category": "missing",
+  "faiss_ms": 0.07930002175271511,
+  "numpy_ms": 0.09300000965595245,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B045",
+  "split": "final",
+  "category": "version",
+  "faiss_ms": 0.09689998114481568,
+  "numpy_ms": 0.09600003249943256,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B046",
+  "split": "final",
+  "category": "version",
+  "faiss_ms": 0.08889997843652964,
+  "numpy_ms": 0.11219998123124242,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B047",
+  "split": "final",
+  "category": "conflict",
+  "faiss_ms": 0.09560002945363522,
+  "numpy_ms": 0.09879999561235309,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B048",
+  "split": "dev",
+  "category": "factual",
+  "faiss_ms": 0.08969998452812433,
+  "numpy_ms": 0.11510000331327319,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B049",
+  "split": "dev",
+  "category": "terminology",
+  "faiss_ms": 0.08169998181983829,
+  "numpy_ms": 0.09619997581467032,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B050",
+  "split": "dev",
+  "category": "paraphrase",
+  "faiss_ms": 0.08299999171867967,
+  "numpy_ms": 0.11119997361674905,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B051",
+  "split": "dev",
+  "category": "multi",
+  "faiss_ms": 0.07819995516911149,
+  "numpy_ms": 0.09360001422464848,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B052",
+  "split": "dev",
+  "category": "missing",
+  "faiss_ms": 0.08969998452812433,
+  "numpy_ms": 0.09729998419061303,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B053",
+  "split": "dev",
+  "category": "missing",
+  "faiss_ms": 0.1344000338576734,
+  "numpy_ms": 0.13239996042102575,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B054",
+  "split": "dev",
+  "category": "factual",
+  "faiss_ms": 0.07740000728517771,
+  "numpy_ms": 0.0961000332608819,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B055",
+  "split": "dev",
+  "category": "terminology",
+  "faiss_ms": 0.0999000039882958,
+  "numpy_ms": 0.12099999003112316,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B056",
+  "split": "dev",
+  "category": "paraphrase",
+  "faiss_ms": 0.08129997877404094,
+  "numpy_ms": 0.09740004315972328,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B057",
+  "split": "dev",
+  "category": "multi",
+  "faiss_ms": 0.08070003241300583,
+  "numpy_ms": 0.09929999941959977,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B058",
+  "split": "dev",
+  "category": "missing",
+  "faiss_ms": 0.0776999513618648,
+  "numpy_ms": 0.09510002564638853,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B059",
+  "split": "dev",
+  "category": "missing",
+  "faiss_ms": 0.08349999552592635,
+  "numpy_ms": 0.10900001507252455,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B060",
+  "split": "dev",
+  "category": "version",
+  "faiss_ms": 0.08949998300522566,
+  "numpy_ms": 0.11530000483617187,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B061",
+  "split": "dev",
+  "category": "version",
+  "faiss_ms": 0.09430001955479383,
+  "numpy_ms": 0.1490999711677432,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B062",
+  "split": "dev",
+  "category": "conflict",
+  "faiss_ms": 0.08399999933317304,
+  "numpy_ms": 0.09809999028220773,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B063",
+  "split": "dev",
+  "category": "version",
+  "faiss_ms": 0.0790000194683671,
+  "numpy_ms": 0.1202999847009778,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B064",
+  "split": "dev",
+  "category": "version",
+  "faiss_ms": 0.11199997970834374,
+  "numpy_ms": 0.11610001092776656,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B065",
+  "split": "dev",
+  "category": "conflict",
+  "faiss_ms": 0.09099999442696571,
+  "numpy_ms": 0.10720000136643648,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B066",
+  "split": "final",
+  "category": "factual",
+  "faiss_ms": 0.08310005068778992,
+  "numpy_ms": 0.09919999865815043,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B067",
+  "split": "final",
+  "category": "terminology",
+  "faiss_ms": 0.0790000194683671,
+  "numpy_ms": 0.09609997505322099,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B068",
+  "split": "final",
+  "category": "paraphrase",
+  "faiss_ms": 0.09039998985826969,
+  "numpy_ms": 0.11470000026747584,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B069",
+  "split": "final",
+  "category": "multi",
+  "faiss_ms": 0.07730000652372837,
+  "numpy_ms": 0.09620003402233124,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B070",
+  "split": "final",
+  "category": "missing",
+  "faiss_ms": 0.08219998562708497,
+  "numpy_ms": 0.11069996980950236,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B071",
+  "split": "final",
+  "category": "missing",
+  "faiss_ms": 0.11009996524080634,
+  "numpy_ms": 0.09670003782957792,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B072",
+  "split": "final",
+  "category": "factual",
+  "faiss_ms": 0.08860003435984254,
+  "numpy_ms": 0.12389995390549302,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B073",
+  "split": "final",
+  "category": "terminology",
+  "faiss_ms": 0.07750000804662704,
+  "numpy_ms": 0.09330001194030046,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B074",
+  "split": "final",
+  "category": "paraphrase",
+  "faiss_ms": 0.08259998867288232,
+  "numpy_ms": 0.10379997547715902,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B075",
+  "split": "final",
+  "category": "multi",
+  "faiss_ms": 0.09609997505322099,
+  "numpy_ms": 0.11570000788196921,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B076",
+  "split": "final",
+  "category": "missing",
+  "faiss_ms": 0.09210000280290842,
+  "numpy_ms": 0.11960003757849336,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B077",
+  "split": "final",
+  "category": "missing",
+  "faiss_ms": 0.15670002903789282,
+  "numpy_ms": 0.139000010676682,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B078",
+  "split": "final",
+  "category": "factual",
+  "faiss_ms": 0.09309995220974088,
+  "numpy_ms": 0.09899999713525176,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B079",
+  "split": "final",
+  "category": "terminology",
+  "faiss_ms": 0.08340005297213793,
+  "numpy_ms": 0.10320002911612391,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B080",
+  "split": "final",
+  "category": "paraphrase",
+  "faiss_ms": 0.10090001160278916,
+  "numpy_ms": 0.11189997894689441,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B081",
+  "split": "final",
+  "category": "multi",
+  "faiss_ms": 0.09609997505322099,
+  "numpy_ms": 0.1162000116892159,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B082",
+  "split": "final",
+  "category": "missing",
+  "faiss_ms": 0.11510000331327319,
+  "numpy_ms": 0.15159999020397663,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B083",
+  "split": "final",
+  "category": "missing",
+  "faiss_ms": 0.09039998985826969,
+  "numpy_ms": 0.1142999972216785,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B084",
+  "split": "final",
+  "category": "version",
+  "faiss_ms": 0.10750000365078449,
+  "numpy_ms": 0.10310002835467458,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B085",
+  "split": "final",
+  "category": "version",
+  "faiss_ms": 0.07779995212331414,
+  "numpy_ms": 0.09980000322684646,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B086",
+  "split": "final",
+  "category": "conflict",
+  "faiss_ms": 0.09970000246539712,
+  "numpy_ms": 0.11040002573281527,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B087",
+  "split": "final",
+  "category": "version",
+  "faiss_ms": 0.08030002936720848,
+  "numpy_ms": 0.09620003402233124,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B088",
+  "split": "final",
+  "category": "version",
+  "faiss_ms": 0.09809999028220773,
+  "numpy_ms": 0.12450001668184996,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B089",
+  "split": "final",
+  "category": "conflict",
+  "faiss_ms": 0.10350003140047193,
+  "numpy_ms": 0.1107999705709517,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B090",
+  "split": "final",
+  "category": "factual",
+  "faiss_ms": 0.10439998004585505,
+  "numpy_ms": 0.12250000145286322,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B091",
+  "split": "final",
+  "category": "terminology",
+  "faiss_ms": 0.1162000116892159,
+  "numpy_ms": 0.15390000771731138,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B092",
+  "split": "final",
+  "category": "paraphrase",
+  "faiss_ms": 0.07979996735230088,
+  "numpy_ms": 0.09480002336204052,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B093",
+  "split": "final",
+  "category": "multi",
+  "faiss_ms": 0.09940000018104911,
+  "numpy_ms": 0.12169999536126852,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B094",
+  "split": "final",
+  "category": "missing",
+  "faiss_ms": 0.07840001489967108,
+  "numpy_ms": 0.0969000393524766,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B095",
+  "split": "final",
+  "category": "missing",
+  "faiss_ms": 0.10870001278817654,
+  "numpy_ms": 0.12729997979477048,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B096",
+  "split": "final",
+  "category": "factual",
+  "faiss_ms": 0.07850001566112041,
+  "numpy_ms": 0.09429996134713292,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B097",
+  "split": "final",
+  "category": "terminology",
+  "faiss_ms": 0.08880003588274121,
+  "numpy_ms": 0.09439996210858226,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B098",
+  "split": "final",
+  "category": "paraphrase",
+  "faiss_ms": 0.08239998714998364,
+  "numpy_ms": 0.09330001194030046,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B099",
+  "split": "final",
+  "category": "multi",
+  "faiss_ms": 0.08179998258128762,
+  "numpy_ms": 0.09599997429177165,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B100",
+  "split": "final",
+  "category": "missing",
+  "faiss_ms": 0.08100003469735384,
+  "numpy_ms": 0.09699998190626502,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B101",
+  "split": "final",
+  "category": "missing",
+  "faiss_ms": 0.08939998224377632,
+  "numpy_ms": 0.10190001921728253,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B102",
+  "split": "dev",
+  "category": "factual",
+  "faiss_ms": 0.08440000237897038,
+  "numpy_ms": 0.09940000018104911,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B103",
+  "split": "dev",
+  "category": "terminology",
+  "faiss_ms": 0.10190001921728253,
+  "numpy_ms": 0.11309998808428645,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B104",
+  "split": "dev",
+  "category": "paraphrase",
+  "faiss_ms": 0.07970002479851246,
+  "numpy_ms": 0.09859999408945441,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B105",
+  "split": "dev",
+  "category": "multi",
+  "faiss_ms": 0.08579995483160019,
+  "numpy_ms": 0.10579999070614576,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B106",
+  "split": "dev",
+  "category": "missing",
+  "faiss_ms": 0.08149998029693961,
+  "numpy_ms": 0.09589997353032231,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B107",
+  "split": "dev",
+  "category": "missing",
+  "faiss_ms": 0.08159998105838895,
+  "numpy_ms": 0.0982999918051064,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B108",
+  "split": "final",
+  "category": "factual",
+  "faiss_ms": 0.07930002175271511,
+  "numpy_ms": 0.09440002031624317,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B109",
+  "split": "final",
+  "category": "terminology",
+  "faiss_ms": 0.08120003622025251,
+  "numpy_ms": 0.10549998842179775,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B110",
+  "split": "final",
+  "category": "paraphrase",
+  "faiss_ms": 0.09439996210858226,
+  "numpy_ms": 0.15139998868107796,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B111",
+  "split": "final",
+  "category": "multi",
+  "faiss_ms": 0.1490999711677432,
+  "numpy_ms": 0.09240000508725643,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B112",
+  "split": "final",
+  "category": "missing",
+  "faiss_ms": 0.09009998757392168,
+  "numpy_ms": 0.09560002945363522,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B113",
+  "split": "final",
+  "category": "missing",
+  "faiss_ms": 0.07870001718401909,
+  "numpy_ms": 0.09489996591582894,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B114",
+  "split": "final",
+  "category": "version",
+  "faiss_ms": 0.08329999400302768,
+  "numpy_ms": 0.09599997429177165,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B115",
+  "split": "final",
+  "category": "version",
+  "faiss_ms": 0.08399999933317304,
+  "numpy_ms": 0.10460003977641463,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B116",
+  "split": "final",
+  "category": "conflict",
+  "faiss_ms": 0.09659997886046767,
+  "numpy_ms": 0.12539996532723308,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B117",
+  "split": "final",
+  "category": "factual",
+  "faiss_ms": 0.07920002099126577,
+  "numpy_ms": 0.09299995144829154,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B118",
+  "split": "final",
+  "category": "terminology",
+  "faiss_ms": 0.08209998486563563,
+  "numpy_ms": 0.09869999485090375,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B119",
+  "split": "final",
+  "category": "paraphrase",
+  "faiss_ms": 0.08149998029693961,
+  "numpy_ms": 0.09520002640783787,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B120",
+  "split": "final",
+  "category": "multi",
+  "faiss_ms": 0.07529999129474163,
+  "numpy_ms": 0.10150001617148519,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B121",
+  "split": "final",
+  "category": "missing",
+  "faiss_ms": 0.08999998681247234,
+  "numpy_ms": 0.11250004172325134,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B122",
+  "split": "final",
+  "category": "missing",
+  "faiss_ms": 0.09720004163682461,
+  "numpy_ms": 0.1148999435827136,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B123",
+  "split": "final",
+  "category": "factual",
+  "faiss_ms": 0.08849997539073229,
+  "numpy_ms": 0.11439999798312783,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B124",
+  "split": "final",
+  "category": "terminology",
+  "faiss_ms": 0.10900001507252455,
+  "numpy_ms": 0.14479999663308263,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B125",
+  "split": "final",
+  "category": "paraphrase",
+  "faiss_ms": 0.08759996853768826,
+  "numpy_ms": 0.10240002302452922,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B126",
+  "split": "final",
+  "category": "multi",
+  "faiss_ms": 0.08120003622025251,
+  "numpy_ms": 0.09980000322684646,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B127",
+  "split": "final",
+  "category": "missing",
+  "faiss_ms": 0.10959996143355966,
+  "numpy_ms": 0.13200001558288932,
+  "agreement": 1.0
+ },
+ {
+  "dataset": "B",
+  "id": "B128",
+  "split": "final",
+  "category": "missing",
+  "faiss_ms": 0.08060003165155649,
+  "numpy_ms": 0.09629997657611966,
+  "agreement": 1.0
+ }
+]

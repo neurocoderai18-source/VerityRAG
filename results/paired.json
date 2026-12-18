@@ -1,0 +1,83 @@
+[
+ {
+  "dataset": "A",
+  "contrast": "E-D",
+  "delta": -0.047619047619,
+  "low": -0.119047619048,
+  "high": 0.0,
+  "wins": 0,
+  "losses": 2
+ },
+ {
+  "dataset": "A",
+  "contrast": "F-E",
+  "delta": 0.142857142857,
+  "low": 0.047619047619,
+  "high": 0.261904761905,
+  "wins": 6,
+  "losses": 0
+ },
+ {
+  "dataset": "A",
+  "contrast": "G-E",
+  "delta": 0.047619047619,
+  "low": 0.0,
+  "high": 0.119047619048,
+  "wins": 2,
+  "losses": 0
+ },
+ {
+  "dataset": "A",
+  "contrast": "D-B",
+  "delta": 0.02380952381,
+  "low": 0.0,
+  "high": 0.071428571429,
+  "wins": 1,
+  "losses": 0
+ },
+ {
+  "dataset": "B",
+  "contrast": "E-D",
+  "delta": 0.125,
+  "low": 0.041666666667,
+  "high": 0.208333333333,
+  "wins": 16,
+  "losses": 4
+ },
+ {
+  "dataset": "B",
+  "contrast": "F-E",
+  "delta": 0.083333333333,
+  "low": 0.010416666667,
+  "high": 0.166666666667,
+  "wins": 12,
+  "losses": 4
+ },
+ {
+  "dataset": "B",
+  "contrast": "G-E",
+  "delta": -0.020833333333,
+  "low": -0.083333333333,
+  "high": 0.03125,
+  "wins": 3,
+  "losses": 5
+ },
+ {
+  "dataset": "B",
+  "contrast": "D-B",
+  "delta": -0.03125,
+  "low": -0.125,
+  "high": 0.0625,
+  "wins": 9,
+  "losses": 12
+ },
+ {
+  "dataset": "B",
+  "contrast": "H-E",
+  "delta": 0.083333333333,
+  "low": 0.03125,
+  "high": 0.145833333333,
+  "wins": 8,
+  "losses": 0
+ }
+]

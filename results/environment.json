@@ -1,0 +1,15 @@
+{
+ "platform":"Windows x64, Python 3.12.10",
+ "cpu":"AMD Ryzen 7 7435HS",
+ "system_ram_bytes":25439199232,
+ "gpu":"NVIDIA GeForce RTX 4050 Laptop GPU",
+ "driver":"591.66",
+ "gpu_total_MiB":6141,
+ "gpu_used_MiB_single_sample_during_generation":2170,
+ "gpu_used_MiB_at_initial_inspection":1614,
+ "server_working_set_bytes_single_sample":695406592,
+ "server":"llama.cpp b13465 Vulkan 42d85ab2d",
+ "runtime_model_metadata":{"n_ctx":4096,"n_ctx_train":32768,"n_embd":896,"n_params":630167424,"size":485452288,"ftype":"Q4_K - Medium"},
+ "weights_bytes":{"encoder":23046789,"reranker":23200716,"generator":491400032},
+ "excluded_after_sampling":[]
+}

@@ -1,0 +1,29 @@
+[
+ {
+  "method": "D",
+  "n": 16,
+  "top1": 0.5,
+  "wrong": 4,
+  "citations": 19,
+  "em": 0.375,
+  "search_ms": 4.475762503716
+ },
+ {
+  "method": "E",
+  "n": 16,
+  "top1": 1.0,
+  "wrong": 3,
+  "citations": 22,
+  "em": 0.4375,
+  "search_ms": 134.408281253855
+ },
+ {
+  "method": "H",
+  "n": 16,
+  "top1": 1.0,
+  "wrong": 0,
+  "citations": 19,
+  "em": 0.625,
+  "search_ms": 126.664949992119
+ }
+]

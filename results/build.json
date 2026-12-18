@@ -1,0 +1,62 @@
+[
+ {
+  "dataset": "A",
+  "size": 256,
+  "chunks": 175,
+  "chunk_ms": 63.485899998340756,
+  "embedding_or_load_ms": 3491.7685000109486,
+  "cached": false,
+  "bytes": 268800,
+  "index_ms": 12.199999997392297
+ },
+ {
+  "dataset": "B",
+  "size": 256,
+  "chunks": 464,
+  "chunk_ms": 87.93330000480637,
+  "embedding_or_load_ms": 7872.171900002286,
+  "cached": false,
+  "bytes": 712704,
+  "index_ms": 13.592400006018579
+ },
+ {
+  "dataset": "A",
+  "size": 128,
+  "chunks": 286,
+  "chunk_ms": 51.09740002080798,
+  "embedding_or_load_ms": 2456.5410999930464,
+  "cached": false,
+  "bytes": 439296,
+  "index_ms": 13.536199985537678
+ },
+ {
+  "dataset": "B",
+  "size": 128,
+  "chunks": 633,
+  "chunk_ms": 79.08369996584952,
+  "embedding_or_load_ms": 5406.813799985684,
+  "cached": false,
+  "bytes": 972288,
+  "index_ms": 15.520999964792281
+ },
+ {
+  "dataset": "A",
+  "size": 512,
+  "chunks": 161,
+  "chunk_ms": 53.25080000329763,
+  "embedding_or_load_ms": 2907.604700012598,
+  "cached": false,
+  "bytes": 247296,
+  "index_ms": 13.729199999943376
+ },
+ {
+  "dataset": "B",
+  "size": 512,
+  "chunks": 444,
+  "chunk_ms": 81.33780001662672,
+  "embedding_or_load_ms": 7832.570500031579,
+  "cached": false,
+  "bytes": 681984,
+  "index_ms": 12.958800012711436
+ }
+]

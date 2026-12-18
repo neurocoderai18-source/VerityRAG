@@ -1,0 +1,802 @@
+[
+  {
+    "id": "56ddde6b9a695914005b9628",
+    "question": "In what country is Normandy located?",
+    "answers": [
+      "France"
+    ],
+    "refs": [
+      "squad/0/0"
+    ],
+    "category": "span",
+    "split": "dev",
+    "dataset": "A",
+    "version": "",
+    "verification": "official"
+  },
+  {
+    "id": "5ad39d53604f3c001a3fe8d1",
+    "question": "Who gave their name to Normandy in the 1000's and 1100's",
+    "answers": [],
+    "refs": [],
+    "category": "impossible",
+    "split": "dev",
+    "dataset": "A",
+    "version": "",
+    "verification": "official"
+  },
+  {
+    "id": "56dddf4066d3e219004dad5f",
+    "question": "Who was the duke in the battle of Hastings?",
+    "answers": [
+      "William the Conqueror"
+    ],
+    "refs": [
+      "squad/0/1"
+    ],
+    "category": "span",
+    "split": "dev",
+    "dataset": "A",
+    "version": "",
+    "verification": "official"
+  },
+  {
+    "id": "5ad3a266604f3c001a3fea27",
+    "question": "What type of major impact did the Norman dynasty have on modern Europe?",
+    "answers": [],
+    "refs": [],
+    "category": "impossible",
+    "split": "dev",
+    "dataset": "A",
+    "version": "",
+    "verification": "official"
+  },
+  {
+    "id": "56dde0379a695914005b9636",
+    "question": "What is the original meaning of the word Norman?",
+    "answers": [
+      "Viking",
+      "Norseman, Viking"
+    ],
+    "refs": [
+      "squad/0/2"
+    ],
+    "category": "span",
+    "split": "dev",
+    "dataset": "A",
+    "version": "",
+    "verification": "official"
+  },
+  {
+    "id": "5ad3ab70604f3c001a3feb89",
+    "question": "What name comes from the English words Normans/Normanz?",
+    "answers": [],
+    "refs": [],
+    "category": "impossible",
+    "split": "dev",
+    "dataset": "A",
+    "version": "",
+    "verification": "official"
+  },
+  {
+    "id": "56e16182e3433e1400422e28",
+    "question": "What branch of theoretical computer science deals with broadly classifying computational problems by difficulty and class of relationship?",
+    "answers": [
+      "Computational complexity theory"
+    ],
+    "refs": [
+      "squad/1/0"
+    ],
+    "category": "span",
+    "split": "dev",
+    "dataset": "A",
+    "version": "",
+    "verification": "official"
+  },
+  {
+    "id": "5ad5316b5b96ef001a10ab72",
+    "question": "What is computational complexity principle?",
+    "answers": [],
+    "refs": [],
+    "category": "impossible",
+    "split": "dev",
+    "dataset": "A",
+    "version": "",
+    "verification": "official"
+  },
+  {
+    "id": "56e16839cd28a01900c67887",
+    "question": "What measure of a computational problem broadly defines the inherent difficulty of the solution?",
+    "answers": [
+      "if its solution requires significant resources",
+      "its solution requires significant resources"
+    ],
+    "refs": [
+      "squad/1/1"
+    ],
+    "category": "span",
+    "split": "dev",
+    "dataset": "A",
+    "version": "",
+    "verification": "official"
+  },
+  {
+    "id": "5ad532575b96ef001a10ab7c",
+    "question": "What measure of computational problem broadly defines the inherent simplicity of the solution?",
+    "answers": [],
+    "refs": [],
+    "category": "impossible",
+    "split": "dev",
+    "dataset": "A",
+    "version": "",
+    "verification": "official"
+  },
+  {
+    "id": "56e17644e3433e1400422f40",
+    "question": "What two fields of theoretical computer science closely mirror computational complexity theory?",
+    "answers": [
+      "analysis of algorithms and computability theory"
+    ],
+    "refs": [
+      "squad/1/2"
+    ],
+    "category": "span",
+    "split": "dev",
+    "dataset": "A",
+    "version": "",
+    "verification": "official"
+  },
+  {
+    "id": "5ad5344b5b96ef001a10ab86",
+    "question": "What are two fields of theoretical computer science that closely mirror computational simplicity theory?",
+    "answers": [],
+    "refs": [],
+    "category": "impossible",
+    "split": "dev",
+    "dataset": "A",
+    "version": "",
+    "verification": "official"
+  },
+  {
+    "id": "5705e26d75f01819005e76d4",
+    "question": "What is Southern California often abbreviated as?",
+    "answers": [
+      "SoCal"
+    ],
+    "refs": [
+      "squad/2/0"
+    ],
+    "category": "span",
+    "split": "dev",
+    "dataset": "A",
+    "version": "",
+    "verification": "official"
+  },
+  {
+    "id": "5ad0178577cf76001a68698a",
+    "question": "What counties does the more extensive eight county definition of SoCal include?",
+    "answers": [],
+    "refs": [],
+    "category": "impossible",
+    "split": "dev",
+    "dataset": "A",
+    "version": "",
+    "verification": "official"
+  },
+  {
+    "id": "5705e33f52bb89140068964c",
+    "question": "What is the name of the region that is not defined by the eight or 10 county definitions?",
+    "answers": [
+      "Southern California Megaregion",
+      "the greater Southern California Megaregion"
+    ],
+    "refs": [
+      "squad/2/1"
+    ],
+    "category": "span",
+    "split": "dev",
+    "dataset": "A",
+    "version": "",
+    "verification": "official"
+  },
+  {
+    "id": "5ad0185a77cf76001a6869b8",
+    "question": "What is one of the 10 megaregions in the United States?",
+    "answers": [],
+    "refs": [],
+    "category": "impossible",
+    "split": "dev",
+    "dataset": "A",
+    "version": "",
+    "verification": "official"
+  },
+  {
+    "id": "5705e3f252bb89140068966a",
+    "question": "Which coastline does Southern California touch?",
+    "answers": [
+      "Pacific"
+    ],
+    "refs": [
+      "squad/2/2"
+    ],
+    "category": "span",
+    "split": "dev",
+    "dataset": "A",
+    "version": "",
+    "verification": "official"
+  },
+  {
+    "id": "5ad01a6277cf76001a686a0c",
+    "question": "What percent of California's 22 million people live in southern California?",
+    "answers": [],
+    "refs": [],
+    "category": "impossible",
+    "split": "dev",
+    "dataset": "A",
+    "version": "",
+    "verification": "official"
+  },
+  {
+    "id": "57092322efce8f15003a7db0",
+    "question": "What company was formed by the merger of Sky Television and British Satellite Broadcasting?",
+    "answers": [
+      "BSkyB"
+    ],
+    "refs": [
+      "squad/3/0"
+    ],
+    "category": "span",
+    "split": "final",
+    "dataset": "A",
+    "version": "",
+    "verification": "official"
+  },
+  {
+    "id": "5a2c08aebfd06b001a5ae989",
+    "question": "What company was angry about the merger of Sky Television and British Satellite Broadcasting?",
+    "answers": [],
+    "refs": [],
+    "category": "impossible",
+    "split": "final",
+    "dataset": "A",
+    "version": "",
+    "verification": "official"
+  },
+  {
+    "id": "57094a79efce8f15003a7dc4",
+    "question": "What year was Setanta Sports awarded Primeier Leage rights to broadcast?",
+    "answers": [
+      "2006"
+    ],
+    "refs": [
+      "squad/3/1"
+    ],
+    "category": "span",
+    "split": "final",
+    "dataset": "A",
+    "version": "",
+    "verification": "official"
+  },
+  {
+    "id": "5a2c0c2fbfd06b001a5ae99b",
+    "question": "Which company had a short legal battle with the European Commission?",
+    "answers": [],
+    "refs": [],
+    "category": "impossible",
+    "split": "final",
+    "dataset": "A",
+    "version": "",
+    "verification": "official"
+  },
+  {
+    "id": "57094b4f9928a814004714f6",
+    "question": "What consortium was BSkyB excluded from?",
+    "answers": [
+      "ONdigital"
+    ],
+    "refs": [
+      "squad/3/2"
+    ],
+    "category": "span",
+    "split": "final",
+    "dataset": "A",
+    "version": "",
+    "verification": "official"
+  },
+  {
+    "id": "5a2c14b4bfd06b001a5ae9d3",
+    "question": "What consortium was BSkyB included with?",
+    "answers": [],
+    "refs": [],
+    "category": "impossible",
+    "split": "final",
+    "dataset": "A",
+    "version": "",
+    "verification": "official"
+  },
+  {
+    "id": "570d2417fed7b91900d45c3d",
+    "question": "What kind of economy does Victoria have?",
+    "answers": [
+      "diversified",
+      "highly diversified"
+    ],
+    "refs": [
+      "squad/4/0"
+    ],
+    "category": "span",
+    "split": "final",
+    "dataset": "A",
+    "version": "",
+    "verification": "official"
+  },
+  {
+    "id": "5a6374de68151a001a9222e6",
+    "question": "What kind of education does Victoria have?",
+    "answers": [],
+    "refs": [],
+    "category": "impossible",
+    "split": "final",
+    "dataset": "A",
+    "version": "",
+    "verification": "official"
+  },
+  {
+    "id": "570d2556fed7b91900d45c47",
+    "question": "Where is the Asian influence strongest in Victoria?",
+    "answers": [
+      "Bendigo"
+    ],
+    "refs": [
+      "squad/4/1"
+    ],
+    "category": "span",
+    "split": "final",
+    "dataset": "A",
+    "version": "",
+    "verification": "official"
+  },
+  {
+    "id": "5a637a8868151a001a922304",
+    "question": "Where is the Asian gold miners strongest in Victoria?",
+    "answers": [],
+    "refs": [],
+    "category": "impossible",
+    "split": "final",
+    "dataset": "A",
+    "version": "",
+    "verification": "official"
+  },
+  {
+    "id": "570d26efb3d812140066d48f",
+    "question": "What kind of representational system does the Victorian Legislative Council have?",
+    "answers": [
+      "multi-member proportional",
+      "multi-member proportional representation system"
+    ],
+    "refs": [
+      "squad/4/2"
+    ],
+    "category": "span",
+    "split": "final",
+    "dataset": "A",
+    "version": "",
+    "verification": "official"
+  },
+  {
+    "id": "5a637f8768151a001a922318",
+    "question": "How many electorates does the Legislative Council have?",
+    "answers": [],
+    "refs": [],
+    "category": "impossible",
+    "split": "final",
+    "dataset": "A",
+    "version": "",
+    "verification": "official"
+  },
+  {
+    "id": "57105da9a58dae1900cd699e",
+    "question": "Where was France's Huguenot population largely centered?",
+    "answers": [
+      "the southern and central parts of France",
+      "southern and central parts of France,",
+      "about one-eighth"
+    ],
+    "refs": [
+      "squad/5/0"
+    ],
+    "category": "span",
+    "split": "final",
+    "dataset": "A",
+    "version": "",
+    "verification": "official"
+  },
+  {
+    "id": "5ad23fded7d075001a4288fc",
+    "question": "When did the Huguenot movement start?",
+    "answers": [],
+    "refs": [],
+    "category": "impossible",
+    "split": "final",
+    "dataset": "A",
+    "version": "",
+    "verification": "official"
+  },
+  {
+    "id": "57106185b654c5140001f8db",
+    "question": "The term Huguenot was originally meant to confer?",
+    "answers": [
+      "derision"
+    ],
+    "refs": [
+      "squad/5/1"
+    ],
+    "category": "span",
+    "split": "final",
+    "dataset": "A",
+    "version": "",
+    "verification": "official"
+  },
+  {
+    "id": "5ad241c7d7d075001a428978",
+    "question": "In what year was Swiss politician Besancon Hugues born?",
+    "answers": [],
+    "refs": [],
+    "category": "impossible",
+    "split": "final",
+    "dataset": "A",
+    "version": "",
+    "verification": "official"
+  },
+  {
+    "id": "57106644b654c5140001f8e5",
+    "question": "What helped spread Protestantism in France?",
+    "answers": [
+      "availability of the Bible in vernacular languages",
+      "the Bible in vernacular languages",
+      "The availability of the Bible in vernacular languages"
+    ],
+    "refs": [
+      "squad/5/2"
+    ],
+    "category": "span",
+    "split": "final",
+    "dataset": "A",
+    "version": "",
+    "verification": "official"
+  },
+  {
+    "id": "5ad243abd7d075001a428a10",
+    "question": "In what year did the Protestant Reformation arrive in France?",
+    "answers": [],
+    "refs": [],
+    "category": "impossible",
+    "split": "final",
+    "dataset": "A",
+    "version": "",
+    "verification": "official"
+  },
+  {
+    "id": "57112686b654c5140001fbd3",
+    "question": "Along with geothermal and nuclear, what is a notable non-combustion heat source?",
+    "answers": [
+      "solar",
+      "solar power",
+      "solar power, nuclear power or geothermal energy"
+    ],
+    "refs": [
+      "squad/6/0"
+    ],
+    "category": "span",
+    "split": "final",
+    "dataset": "A",
+    "version": "",
+    "verification": "official"
+  },
+  {
+    "id": "5ad3bd8f604f3c001a3fef2d",
+    "question": "Along with geothermal and nuclear, what is a notable combustion heat source?",
+    "answers": [],
+    "refs": [],
+    "category": "impossible",
+    "split": "final",
+    "dataset": "A",
+    "version": "",
+    "verification": "official"
+  },
+  {
+    "id": "571126dfa58dae1900cd6cb2",
+    "question": "What was the first true engine that was commercially successful?",
+    "answers": [
+      "atmospheric engine",
+      "the atmospheric engine"
+    ],
+    "refs": [
+      "squad/6/1"
+    ],
+    "category": "span",
+    "split": "final",
+    "dataset": "A",
+    "version": "",
+    "verification": "official"
+  },
+  {
+    "id": "5ad3c637604f3c001a3ff017",
+    "question": "What was the first true vacuum that was commercially successful?",
+    "answers": [],
+    "refs": [],
+    "category": "impossible",
+    "split": "final",
+    "dataset": "A",
+    "version": "",
+    "verification": "official"
+  },
+  {
+    "id": "571127a5a58dae1900cd6cc4",
+    "question": "In what country was a full-scale working railway steam locomotive first invented?",
+    "answers": [
+      "United Kingdom"
+    ],
+    "refs": [
+      "squad/6/2"
+    ],
+    "category": "span",
+    "split": "final",
+    "dataset": "A",
+    "version": "",
+    "verification": "official"
+  },
+  {
+    "id": "5ad3cd43604f3c001a3ff183",
+    "question": "In what country was a full-scale working railway steam centre first invented?",
+    "answers": [],
+    "refs": [],
+    "category": "impossible",
+    "split": "final",
+    "dataset": "A",
+    "version": "",
+    "verification": "official"
+  },
+  {
+    "id": "571a484210f8ca1400304fbd",
+    "question": "The atomic number of the periodic table for oxygen?",
+    "answers": [
+      "8"
+    ],
+    "refs": [
+      "squad/7/0"
+    ],
+    "category": "span",
+    "split": "final",
+    "dataset": "A",
+    "version": "",
+    "verification": "official"
+  },
+  {
+    "id": "5ad21646d7d075001a4283c4",
+    "question": "What element has an atomic symbol of O?",
+    "answers": [],
+    "refs": [],
+    "category": "impossible",
+    "split": "final",
+    "dataset": "A",
+    "version": "",
+    "verification": "official"
+  },
+  {
+    "id": "571a49de4faf5e1900b8a94a",
+    "question": "Oxygen is released in cellular respiration by?",
+    "answers": [
+      "photosynthesis"
+    ],
+    "refs": [
+      "squad/7/1"
+    ],
+    "category": "span",
+    "split": "final",
+    "dataset": "A",
+    "version": "",
+    "verification": "official"
+  },
+  {
+    "id": "5ad21e1ad7d075001a42846e",
+    "question": "What are examples of organic proteins? ",
+    "answers": [],
+    "refs": [],
+    "category": "impossible",
+    "split": "final",
+    "dataset": "A",
+    "version": "",
+    "verification": "official"
+  },
+  {
+    "id": "571a4b0f10f8ca1400304fd5",
+    "question": "Who proved that air is necessary for combustion?",
+    "answers": [
+      "Robert Boyle",
+      "Boyle"
+    ],
+    "refs": [
+      "squad/7/2"
+    ],
+    "category": "span",
+    "split": "final",
+    "dataset": "A",
+    "version": "",
+    "verification": "official"
+  },
+  {
+    "id": "5ad22a95d7d075001a4285da",
+    "question": "What did John Mayow prove that air is necessary for?",
+    "answers": [],
+    "refs": [],
+    "category": "impossible",
+    "split": "final",
+    "dataset": "A",
+    "version": "",
+    "verification": "official"
+  },
+  {
+    "id": "5725b33f6a3fe71400b8952d",
+    "question": "When did the 1973 oil crisis begin?",
+    "answers": [
+      "October 1973",
+      "October",
+      "1973"
+    ],
+    "refs": [
+      "squad/8/0"
+    ],
+    "category": "span",
+    "split": "final",
+    "dataset": "A",
+    "version": "",
+    "verification": "official"
+  },
+  {
+    "id": "5a38a8d2a4b263001a8c1875",
+    "question": "When did OPEC begin?",
+    "answers": [],
+    "refs": [],
+    "category": "impossible",
+    "split": "final",
+    "dataset": "A",
+    "version": "",
+    "verification": "official"
+  },
+  {
+    "id": "5725b5a689a1e219009abd28",
+    "question": "Why did the European nations and Japan separated themselves from United States during the crisis?",
+    "answers": [
+      "to avoid being targeted by the boycott"
+    ],
+    "refs": [
+      "squad/8/1"
+    ],
+    "category": "span",
+    "split": "final",
+    "dataset": "A",
+    "version": "",
+    "verification": "official"
+  },
+  {
+    "id": "5a38aa28a4b263001a8c187f",
+    "question": "How did the crisis impact Arabs?",
+    "answers": [],
+    "refs": [],
+    "category": "impossible",
+    "split": "final",
+    "dataset": "A",
+    "version": "",
+    "verification": "official"
+  },
+  {
+    "id": "5725b76389a1e219009abd4a",
+    "question": "When did the United States withdraw from the Bretton Woods Accord?",
+    "answers": [
+      "On August 15, 1971",
+      "August 15, 1971"
+    ],
+    "refs": [
+      "squad/8/2"
+    ],
+    "category": "span",
+    "split": "final",
+    "dataset": "A",
+    "version": "",
+    "verification": "official"
+  },
+  {
+    "id": "5a38ab9fa4b263001a8c1889",
+    "question": "In what year did OPEC pull out of the Bretton Woods Accord?",
+    "answers": [],
+    "refs": [],
+    "category": "impossible",
+    "split": "final",
+    "dataset": "A",
+    "version": "",
+    "verification": "official"
+  },
+  {
+    "id": "5725b7f389a1e219009abd5d",
+    "question": "What is European Union Law?",
+    "answers": [
+      "a body of treaties and legislation",
+      "a body of treaties and legislation, such as Regulations and Directives, which have direct effect or indirect effect on the laws of European Union member states",
+      "a body of treaties and legislation, such as Regulations and Directives"
+    ],
+    "refs": [
+      "squad/9/0"
+    ],
+    "category": "span",
+    "split": "final",
+    "dataset": "A",
+    "version": "",
+    "verification": "official"
+  },
+  {
+    "id": "5ad108f9645df0001a2d0a74",
+    "question": "What are the three sources of American Union Law?",
+    "answers": [],
+    "refs": [],
+    "category": "impossible",
+    "split": "final",
+    "dataset": "A",
+    "version": "",
+    "verification": "official"
+  },
+  {
+    "id": "5725bbec271a42140099d0d1",
+    "question": "Who applies European Union law?",
+    "answers": [
+      "courts of member states and the Court of Justice of the European Union",
+      "the courts of member states and the Court of Justice of the European Union"
+    ],
+    "refs": [
+      "squad/9/1"
+    ],
+    "category": "span",
+    "split": "final",
+    "dataset": "A",
+    "version": "",
+    "verification": "official"
+  },
+  {
+    "id": "5ad10e0f645df0001a2d0b72",
+    "question": "Who applies American Union law?",
+    "answers": [],
+    "refs": [],
+    "category": "impossible",
+    "split": "final",
+    "dataset": "A",
+    "version": "",
+    "verification": "official"
+  },
+  {
+    "id": "5725c743ec44d21400f3d549",
+    "question": "What are the two primary constitutional sources of the European Union?",
+    "answers": [
+      "Treaty on European Union (TEU) and the Treaty on the Functioning of the European Union (TFEU)",
+      "the Treaty on European Union (TEU) and the Treaty on the Functioning of the European Union (TFEU)"
+    ],
+    "refs": [
+      "squad/9/2"
+    ],
+    "category": "span",
+    "split": "final",
+    "dataset": "A",
+    "version": "",
+    "verification": "official"
+  },
+  {
+    "id": "5ad10ece645df0001a2d0b98",
+    "question": "Who has a codified constitution?",
+    "answers": [],
+    "refs": [],
+    "category": "impossible",
+    "split": "final",
+    "dataset": "A",
+    "version": "",
+    "verification": "official"
+  }
+]
